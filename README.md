@@ -45,6 +45,7 @@
 ### 📫 How to reach me
 📧 **Email:** polupraveen43@gmail.com  
 💼 **LinkedIn:** https://www.linkedin.com/in/praveen-kumar-polu-b488b4372 
+
 🐙 **GitHub:** [@p-praveenkumar](https://github.com/p-praveenkumar)
 
 ---
