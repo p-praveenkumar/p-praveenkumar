@@ -1,4 +1,4 @@
-## 👋 Hi there, I'm **Polu Praveen Kumar**  
+## 👋 Hi , I'm **Polu Praveen Kumar**  
 
 💻 **Aspiring Software Engineer | Java Full Stack Developer**  
 🚀 Skilled in Java, Spring Boot, ReactJS, and MySQL  
